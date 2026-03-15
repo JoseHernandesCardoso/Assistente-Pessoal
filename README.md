@@ -1,0 +1,3 @@
+Projeto pessoal de um assistente virtual baseado em IA para ajudar em tarefas simples no computador.
+
+TODO...
